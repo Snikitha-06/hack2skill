@@ -1,0 +1,65 @@
+# ============================================================
+# NutriSense AI - Project Requirements
+# ============================================================
+# This is a Flutter/Dart project. Dependencies are managed via
+# pubspec.yaml (not pip). This file documents all requirements
+# for setup and reference.
+# ============================================================
+
+# ── Flutter SDK ──────────────────────────────────────────────
+Flutter SDK >= 3.10.0
+Dart SDK >= 3.0.0 < 4.0.0
+
+# ── Flutter Dependencies (from pubspec.yaml) ────────────────
+cupertino_icons: ^1.0.6
+google_fonts: ^6.1.0
+firebase_core: ^2.24.0
+firebase_auth: ^4.15.0
+cloud_firestore: ^4.13.0
+google_generative_ai: ^0.2.0
+http: ^1.1.0
+speech_to_text: ^6.6.0
+flutter_tts: ^3.8.5
+image_picker: ^1.0.4
+permission_handler: ^11.0.1
+shared_preferences: ^2.2.2
+fl_chart: ^0.65.0
+intl: ^0.18.1
+uuid: ^4.1.0
+
+# ── Dev Dependencies ────────────────────────────────────────
+flutter_test (SDK)
+flutter_lints: ^3.0.1
+
+# ── External API Keys Required ──────────────────────────────
+Google Gemini API Key (https://aistudio.google.com/app/apikey)
+
+# ── Firebase Setup (Optional for hackathon demo) ────────────
+Firebase Project with:
+  - Firebase Authentication
+  - Cloud Firestore
+  - Firebase Storage
+
+# ── Android Requirements ────────────────────────────────────
+Android SDK >= 21 (Android 5.0 Lollipop)
+Kotlin >= 1.8.0
+Gradle >= 7.4
+
+# ── iOS Requirements ────────────────────────────────────────
+iOS >= 12.0
+Xcode >= 14.0
+CocoaPods >= 1.12.0
+
+# ── Permissions Required ────────────────────────────────────
+INTERNET
+RECORD_AUDIO (voice logging)
+CAMERA (food photo capture)
+READ_EXTERNAL_STORAGE (gallery access)
+SPEECH_RECOGNITION (iOS)
+
+# ── Installation Steps ──────────────────────────────────────
+# 1. Install Flutter: https://docs.flutter.dev/get-started/install
+# 2. Clone this repository
+# 3. Add Gemini API key in lib/config/api_keys.dart
+# 4. Run: flutter pub get
+# 5. Run: flutter run
